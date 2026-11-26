@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planner — HearthBudget</title>
+<meta name="description" content="HearthBudget — the household budget planner. See where the money goes, keep the 50/30/20 split in sight, and give every dollar a job.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b2118'/%3E%3Cpath d='M7 18 L16 9 L25 18' fill='none' stroke='%23f6e3d3' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M10 16.5 V25 H22 V16.5' fill='none' stroke='%23f6e3d3' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./css/tokens.css">
+<link rel="stylesheet" href="./css/layout.css">
+<link rel="stylesheet" href="./css/components.css">
+</head>
+<body>
+<a class="skip-link" href="#view">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/planner" aria-label="HearthBudget home">
+      <svg class="brand-mark" viewBox="0 0 32 32" width="34" height="34" aria-hidden="true">
+        <path d="M4 17 L16 6 L28 17" fill="none" stroke="#f6e3d3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M8 15.5 V27 H24 V15.5" fill="none" stroke="#f6e3d3" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M13.5 27 V20.5 H18.5 V27" fill="#a34a24" stroke="#f6e3d3" stroke-width="1.4" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand-name">Hearth<span class="brand-light">Budget</span></span>
+    </a>
+    <p class="site-tagline">A calm plan for household money</p>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/planner" data-route="planner">Planner</a>
+      <a href="#/goals" data-route="goals">Savings goals</a>
+      <a href="#/bills" data-route="bills">Bills &amp; calendar</a>
+      <a href="#/guide" data-route="guide">Guide</a>
+    </nav>
+  </div>
+</header>
+<main id="view" class="wrap" tabindex="-1"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>HearthBudget runs entirely in your browser.</strong> Your numbers are saved on this
+    device only — no account, no uploads, nothing leaves this page. The example household is a
+    starting point: change any figure and every page updates with it.</p>
+    <p class="footer-note">Built as a static site. Money figures are in US dollars; the 50/30/20 split is a guide, not a rule.</p>
+  </div>
+</footer>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+/* HearthBudget design tokens: warm hearth palette, type, spacing. */
+:root {
+  --paper: #faf5ec;
+  --card: #fffdf7;
+  --line: #e3d7c3;
+  --ink: #2b2118;
+  --soft: #6f5d4b;
+  --accent: #a34a24;
+  --accent-dark: #7e3717;
+  --accent-soft: #f6e3d3;
+  --green: #3e7c4f;
+  --green-soft: #dcead9;
+  --amber: #cf8a1d;
+  --amber-soft: #f7ead0;
+  --red: #b3372a;
+  --red-soft: #f9e2de;
+  --radius: 14px;
+  --font-body: "Avenir Next", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-display: "Iowan Old Style", Palatino, Georgia, serif;
+  --max-width: 1180px;
+  --space: 1rem;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; margin: 0 0 .5rem; }
+h1 { font-size: clamp(1.9rem, 4vw, 2.7rem); letter-spacing: -.01em; }
+h2 { font-size: 1.35rem; }
+h3 { font-size: 1.1rem; }
+p { margin: 0 0 .75rem; }
+
+a { color: var(--accent-dark); }
+a:hover { color: var(--accent); }
+
+:focus-visible {
+  outline: 3px solid var(--amber);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 20;
+  background: var(--ink);
+  color: #fff;
+  padding: .6rem 1rem;
+  border-radius: 8px;
+  transition: top .15s ease;
+}
+.skip-link:focus { top: 1rem; color: #fff; }
+
+button, input, select { font: inherit; color: inherit; }
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
+input[type="number"] { -moz-appearance: textfield; appearance: textfield; }
+
+/* Visually hidden, still announced by screen readers. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
